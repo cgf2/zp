@@ -543,7 +543,7 @@ window.familyData = [
     "备注": "",
     "代数": 7,
     "生日": "九月初九",
-    "图片": null
+    "图片": "https://www.helloimg.com/i/2026/12/07/6b164998a7281.jpg"
   },
   {
     "ID": 40,
@@ -557,7 +557,7 @@ window.familyData = [
     "备注": "",
     "代数": 7,
     "生日": "九月十七",
-    "图片": null
+    "图片": "https://www.helloimg.com/i/2026/12/07/6b16499958f0b.jpg"
   },
   {
     "ID": 41,
@@ -641,7 +641,7 @@ window.familyData = [
     "备注": "小名：长战",
     "代数": 8,
     "生日": "四月十一",
-    "图片": null
+    "图片": "https://www.helloimg.com/i/2026/12/07/6b1649c536a25.jpg"
   },
   {
     "ID": 47,
@@ -753,7 +753,7 @@ window.familyData = [
     "备注": "小名：长得",
     "代数": 8,
     "生日": "七月初二",
-    "图片": null
+    "图片": "https://www.helloimg.com/i/2026/12/07/6b1649c8600dd.jpg"
   },
   {
     "ID": 55,
